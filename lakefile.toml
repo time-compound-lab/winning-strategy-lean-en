@@ -1,0 +1,17 @@
+name = "WinningStrategy"
+version = "0.1.0"
+defaultTargets = ["WinningStrategy"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.1"
+
+[[lean_lib]]
+name = "WinningStrategy"
