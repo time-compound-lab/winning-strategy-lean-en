@@ -1,6 +1,6 @@
 # Code for *Is There a Winning Strategy?*
 
-Puzzles, Combinatorial Games, and Surreal Numbers in Lean 4
+Puzzles, Combinatorial Game Theory, and Surreal Numbers in Lean 4
 
 All the code from *Is There a Winning Strategy?* by Cole Ducade (Time & Compound Lab).
 
